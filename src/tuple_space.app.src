@@ -1,0 +1,7 @@
+{application, tuple_space,
+    [{description, "Distributed Tuple Space"},
+     {vsn, "1.0.0"},
+     {registered, [ts_registry, ts_spaces_sup]},
+     {applications, [kernel, stdlib, mnesia]},
+     {mod, {tuple_space_app, []}},
+     {env, []}]}.

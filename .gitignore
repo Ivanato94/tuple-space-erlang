@@ -1,0 +1,13 @@
+.rebar3/
+_build/
+.rebar/
+rebar.lock
+ebin/
+Mnesia*/
+*.DCD
+*.DAT
+*.LOG
+erl_crash.dump
+esame-applicazioni-distribuite-master/
+project_25_26*.pdf
+scripts/
